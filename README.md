@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2523-closest-prime-numbers-in-range](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2523-closest-prime-numbers-in-range) |
 | [3360-stone-removal-game](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3360-stone-removal-game) |
 | [3524-find-x-value-of-array-i](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3524-find-x-value-of-array-i) |
 | [3525-find-x-value-of-array-ii](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3525-find-x-value-of-array-ii) |
@@ -308,16 +309,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0204-count-primes) |
+| [2523-closest-prime-numbers-in-range](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2523-closest-prime-numbers-in-range) |
 ## Primality Test
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0204-count-primes) |
+| [2523-closest-prime-numbers-in-range](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2523-closest-prime-numbers-in-range) |
 ## Sieve Theory
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0204-count-primes) |
+| [2523-closest-prime-numbers-in-range](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2523-closest-prime-numbers-in-range) |
 ## Prime Number Sieve
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0204-count-primes) |
+| [2523-closest-prime-numbers-in-range](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2523-closest-prime-numbers-in-range) |
 <!---LeetCode Topics End-->
