@@ -42,6 +42,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0009-palindrome-number) |
 | [0204-count-primes](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0204-count-primes) |
 | [0509-fibonacci-number](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0509-fibonacci-number) |
 | [0836-rectangle-overlap](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0836-rectangle-overlap) |
