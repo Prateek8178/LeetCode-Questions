@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0836-rectangle-overlap](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0836-rectangle-overlap) |
 | [1401-circle-and-rectangle-overlapping](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1401-circle-and-rectangle-overlapping) |
 | [1621-number-of-sets-of-k-non-overlapping-line-segments](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1621-number-of-sets-of-k-non-overlapping-line-segments) |
+| [2520-count-the-digits-that-divide-a-number](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2520-count-the-digits-that-divide-a-number) |
 | [2523-closest-prime-numbers-in-range](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2523-closest-prime-numbers-in-range) |
 | [3360-stone-removal-game](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3360-stone-removal-game) |
 | [3524-find-x-value-of-array-i](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3524-find-x-value-of-array-i) |
