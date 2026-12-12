@@ -24,6 +24,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0835-image-overlap](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0835-image-overlap) |
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -177,6 +178,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [1096-brace-expansion-ii](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1096-brace-expansion-ii) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
+| [2164-sort-even-and-odd-indices-independently](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
 | [3414-maximum-score-of-non-overlapping-intervals](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3414-maximum-score-of-non-overlapping-intervals) |
 ## Heap (Priority Queue)
