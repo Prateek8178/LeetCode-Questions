@@ -124,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1541-minimum-insertions-to-balance-a-parentheses-string](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1541-minimum-insertions-to-balance-a-parentheses-string) |
 | [1614-maximum-nesting-depth-of-the-parentheses](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1614-maximum-nesting-depth-of-the-parentheses) |
 | [1945-sum-of-digits-of-string-after-convert](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1945-sum-of-digits-of-string-after-convert) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2243-calculate-digit-sum-of-a-string) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1477-find-two-non-overlapping-sub-arrays-each-with-target-sum](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1477-find-two-non-overlapping-sub-arrays-each-with-target-sum) |
 | [1520-maximum-number-of-non-overlapping-substrings](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1520-maximum-number-of-non-overlapping-substrings) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3483-unique-3-digit-even-numbers) |
 ## Sorting
@@ -194,6 +196,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0347-top-k-frequent-elements](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0347-top-k-frequent-elements) |
 | [0387-first-unique-character-in-a-string](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0387-first-unique-character-in-a-string) |
+| [2068-check-whether-two-strings-are-almost-equivalent](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2068-check-whether-two-strings-are-almost-equivalent) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3005-count-elements-with-maximum-frequency) |
 ## Quickselect
 |  |
