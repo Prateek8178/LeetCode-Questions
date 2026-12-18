@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/Prateek8178/LeetCode-Questions/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [2164-sort-even-and-odd-indices-independently](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2164-sort-even-and-odd-indices-independently) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
+| [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 | [2942-find-words-containing-character](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2942-find-words-containing-character) |
 | [3005-count-elements-with-maximum-frequency](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3005-count-elements-with-maximum-frequency) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/Prateek8178/LeetCode-Questions/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -240,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0344-reverse-string](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/Prateek8178/LeetCode-Questions/tree/master/0349-intersection-of-two-arrays) |
 | [2472-maximum-number-of-non-overlapping-palindrome-substrings](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2472-maximum-number-of-non-overlapping-palindrome-substrings) |
+| [2511-maximum-enemy-forts-that-can-be-captured](https://github.com/Prateek8178/LeetCode-Questions/tree/master/2511-maximum-enemy-forts-that-can-be-captured) |
 ## Greedy
 |  |
 | ------- |
